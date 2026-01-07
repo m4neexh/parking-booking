@@ -1,0 +1,15 @@
+# Copy this file to .env and update the values
+
+# Server Configuration
+PORT=3000
+NODE_ENV=development
+
+# MongoDB Configuration
+MONGODB_URI=mongodb://localhost:27017/parking_booking
+# For MongoDB Atlas (cloud), use:
+# MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/parking_booking
+
+# JWT Secret Key (Change this to a random string in production)
+JWT_SECRET=your_super_secret_jwt_key_change_this_in_production
+JWT_EXPIRE=7d
+
